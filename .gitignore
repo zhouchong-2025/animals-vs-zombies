@@ -1,0 +1,10 @@
+.DS_Store
+/动物大战僵尸*.html
+/月光面包房.html
+/概念设计/
+/dist/
+/node_modules/
+/test-results/
+*.log
+
+/动物大战僵尸*.json
